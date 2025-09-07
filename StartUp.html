@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.CSS">
+    <title>Product Page Design Website</title>
+</head>
+<body>
+    <div class="container">
+        <div class="product">
+            <div class="gallery">
+                <img src="Images/image1.png" id="ProductImg">
+                <div class="controls">
+                    <span class="btn active"></span>
+                    <span class="btn"></span>
+                    <span class="btn"></span>
+                </div>
+            </div>
+            <div class="details">
+                <h1>Casual T Shirt</h1>
+                <h2>$18.40</h2>
+                <h3>35% OFF</h3>
+                <p>Wrangler is the American manufacturer of Jeans and other clothing 
+                    items,particularly 
+                    workwear and other costumes.
+                </p>
+                <form action="Backend.cpp">
+                    <div class="size-select">
+                       <p>Size</p>
+                      <label for="small">
+                        <input type="radio" name="size" id="small">
+                        <span>S</span>
+                      </label>
+                      <label for="Medium">
+                        <input type="radio" name="size" id="Medium">
+                        <span>M</span>
+                      </label>
+                      <label for="Large">
+                        <input type="radio" name="size" id="Large">
+                        <span>L</span>
+                      </label>
+                      <label for="extraLarge">
+                        <input type="radio" name="size" id="extraLarge">
+                        <span>XL</span>
+                      </label>
+                      <label for="moreextraLarge">
+                        <input type="radio" name="size" id="moreextraLarge">
+                        <span>XXL</span>
+                      </label>
+                    </div> 
+                    <div class="color-select">
+                        <p>Color</p>
+                        <label for="red">
+                            <input type="radio" name="color" id="red">
+                            <span class="color-select1"></span>
+                        </label>
+                        <label for="green">
+                            <input type="radio" name="color" id="green">
+                            <span class="color-select2"></span>
+                        </label>
+                        <label for="blue">
+                            <input type="radio" name="color" id="blue">
+                            <span class="color-select3"></span>
+                        </label>
+                        <label for="pink">
+                            <input type="radio" name="color" id="pink">
+                            <span class="color-select4"></span>
+                        </label>
+                    </div> 
+                    <div class="quntity-select">
+                        <p>Quantity</p>
+                        <input type="number" name="quntity" id="F7" value="1">
+                    </div>
+                    <input type="submit" id="F8" value="Buy Now">
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="Logic.JS"></script>
+</body>
+</html>
